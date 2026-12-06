@@ -1,0 +1,54 @@
+{
+  "id": "dead-bars",
+  "band": "Dead Bars",
+  "from": "Seattle, WA",
+  "sounds": [
+    "punk",
+    "garage",
+    "pop punk"
+  ],
+  "bandcamp": "https://deadbars.bandcamp.com",
+  "instagram": "",
+  "intro": "Meet Dead Bars. Seattle punk, one dead bar at a time.",
+  "facts": [
+    {
+      "card": "Bio: \"one dead bar at a time\"",
+      "say": "Their whole Bandcamp bio? One dead bar at a time.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Self-titled LP, 2014",
+      "say": "Their self-titled record came out in May 2014. Recorded in August 2013 by Eric Wolfman Randall.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Dream Gig on No Idea Records",
+      "say": "They put out Dream Gig on No Idea Records and played a session at KEXP.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "Newest: You Look Like a Smoker",
+      "say": "Newest release is You Look Like a Smoker, from March 2026.",
+      "src": [
+        0
+      ]
+    }
+  ],
+  "listen": "Dead Bars (2014)",
+  "sources": [
+    {
+      "name": "Dead Bars on Bandcamp",
+      "url": "https://deadbars.bandcamp.com/album/dead-bars"
+    },
+    {
+      "name": "Punknews",
+      "url": "https://www.punknews.org/article/63726"
+    }
+  ]
+}
