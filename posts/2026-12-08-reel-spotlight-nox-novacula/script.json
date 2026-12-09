@@ -1,0 +1,50 @@
+{
+  "id": "nox-novacula",
+  "band": "Nox Novacula",
+  "from": "Seattle, WA",
+  "sounds": [
+    "deathrock",
+    "post-punk",
+    "goth"
+  ],
+  "bandcamp": "https://noxnovacula.bandcamp.com",
+  "instagram": "",
+  "intro": "Meet Nox Novacula. Seattle deathrock.",
+  "facts": [
+    {
+      "card": "Formed in Seattle, 2017",
+      "say": "They formed in Seattle in 2017. Decibel called them Seattle's deathrock darlings.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Debut LP: Ascension, 2019",
+      "say": "Their first full length, Ascension, came out in 2019 on Manic Depression Records from Paris.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Feed the Fire on Artoffact",
+      "say": "Album two, Feed the Fire, came out on Artoffact Records in 2024.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Produced by Matt Bayles",
+      "say": "Matt Bayles worked on both records.",
+      "src": [
+        0
+      ]
+    }
+  ],
+  "listen": "Feed the Fire (2024)",
+  "sources": [
+    {
+      "name": "Decibel",
+      "url": "https://decibelmagazine.com/2024/07/31/album-premiere-nox-novacula-feed-the-fire/"
+    }
+  ]
+}
