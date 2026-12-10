@@ -1,0 +1,55 @@
+{
+  "id": "year-of-the-cobra",
+  "band": "Year of the Cobra",
+  "from": "Seattle, WA",
+  "sounds": [
+    "doom",
+    "desert rock",
+    "punk"
+  ],
+  "bandcamp": "https://yearofthecobra.bandcamp.com",
+  "instagram": "",
+  "intro": "Meet Year of the Cobra. Seattle doom, and it's just two people.",
+  "facts": [
+    {
+      "card": "Two people. Bass, drums, vocals.",
+      "say": "It's a duo. Amy Tung Barrysmith on bass and vocals, Jon Barrysmith on drums. That's the whole band.",
+      "src": [
+        0,
+        1
+      ]
+    },
+    {
+      "card": "Doom + desert rock + punk",
+      "say": "Noisey called their sound doom with desert rock and punk mixed in.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "Back in 2025 after six years away",
+      "say": "Their self-titled album came out in February 2025 on Prophecy Productions, their third full-length, after six years away.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Produced by Matt Bayles",
+      "say": "Matt Bayles engineered, mixed and produced it. Brad Boatright mastered it.",
+      "src": [
+        0
+      ]
+    }
+  ],
+  "listen": "Year of the Cobra (2025)",
+  "sources": [
+    {
+      "name": "Outlaws of the Sun review (2025)",
+      "url": "https://outlawsofthesun.blogspot.com/2025/02/year-of-cobra-year-of-cobra-album-review.html"
+    },
+    {
+      "name": "Noisey",
+      "url": "https://motherboard.vice.com/en/article/a37ez8/year-of-the-cobra-gives-desert-doom-a-seattle-twist-on-burn-your-dead"
+    }
+  ]
+}
