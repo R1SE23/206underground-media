@@ -1,0 +1,54 @@
+{
+  "id": "christian-mistress",
+  "band": "Christian Mistress",
+  "from": "Olympia, WA",
+  "sounds": [
+    "heavy metal",
+    "occult rock"
+  ],
+  "bandcamp": "",
+  "instagram": "",
+  "intro": "Meet Christian Mistress. Heavy metal out of Olympia.",
+  "facts": [
+    {
+      "card": "Olympia, 2008",
+      "say": "They formed in Olympia in 2008.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NWOBHM energy",
+      "say": "Their sound gets tied to the new wave of British heavy metal.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Signed to Relapse",
+      "say": "They're signed to Relapse Records, after starting out on 20 Buck Spin.",
+      "src": [
+        0,
+        1
+      ]
+    },
+    {
+      "card": "Back in 2025",
+      "say": "Children of the Earth came out in 2025, ten years after To Your Death.",
+      "src": [
+        0
+      ]
+    }
+  ],
+  "listen": "Possession (2012)",
+  "sources": [
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christian_Mistress"
+    },
+    {
+      "name": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/christian-mistress-signs-with-relapse-records"
+    }
+  ]
+}
