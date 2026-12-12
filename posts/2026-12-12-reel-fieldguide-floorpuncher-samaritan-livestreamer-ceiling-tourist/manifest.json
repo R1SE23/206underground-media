@@ -1,0 +1,29 @@
+{
+  "kind": "reel",
+  "reel": "fieldguide",
+  "date": "2026-12-12",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "caption": "Field Guide to Seattle Show Species, part 4.\n\nnew field guide entry. tag your floorpuncher, they owe the floor an apology.\n\n\u00b7 The Floorpuncher (Pugnus terrae)\n\u00b7 The Pit Samaritan (Manus auxilia)\n\u00b7 The Livestreamer (Telephonus obstructus)\n\u00b7 The Ceiling Tourist (Volans repetitus)\n\nFollow for every Seattle punk, hardcore, indie and club show, every week.\n\n#seattlehardcore #seattlepunk #206 #pnwhardcore #diyshows",
+  "alt_text": "Animated nature-documentary parody: SEATTLE SHOW SPECIES, part 4.",
+  "seconds": 49.1,
+  "music": "Sturdy Wings - Counterparts - @erlaangga.e (Instagram library)",
+  "music_credit": "",
+  "episode": "floorpuncher-samaritan-livestreamer-ceiling-tourist",
+  "hook": "4 species you will find in every seattle pit",
+  "variants": [
+    {
+      "video": "reel.mp4",
+      "hook": "4 species you will find in every seattle pit",
+      "rank": 1
+    }
+  ],
+  "ig_audio": {
+    "audio_id": "1079971306801631",
+    "title": "Sturdy Wings - Counterparts",
+    "artist": "@erlaangga.e",
+    "query": "Counterparts",
+    "seconds": 202.233
+  },
+  "voiceover": true
+}
