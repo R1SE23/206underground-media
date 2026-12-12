@@ -1,0 +1,50 @@
+{
+  "id": "kinski",
+  "band": "Kinski",
+  "from": "Seattle, WA",
+  "sounds": [
+    "noise rock",
+    "space rock",
+    "instrumental"
+  ],
+  "bandcamp": "",
+  "instagram": "",
+  "intro": "Meet Kinski. Seattle noise and space rock since 1998.",
+  "facts": [
+    {
+      "card": "Started in a pub, 1998",
+      "say": "Kinski formed in Seattle in 1998. Wikipedia says it started in a pub.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Three records on Sub Pop",
+      "say": "They put out Airs Above Your Station, Alpine Static and Down Below It's Chaos on Sub Pop.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Opened for Tool, 2007",
+      "say": "In spring 2007 they opened for Tool on the 10,000 Days tour.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Newest: Stumbledown Terrace",
+      "say": "Their newest album is Stumbledown Terrace, from 2025.",
+      "src": [
+        0
+      ]
+    }
+  ],
+  "listen": "Alpine Static (2005)",
+  "sources": [
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kinski_(band)"
+    }
+  ]
+}
