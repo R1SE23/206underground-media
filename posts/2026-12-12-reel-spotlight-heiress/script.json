@@ -1,0 +1,50 @@
+{
+  "id": "heiress",
+  "band": "Heiress",
+  "from": "Seattle, WA",
+  "sounds": [
+    "sludge",
+    "post-metal",
+    "hardcore"
+  ],
+  "bandcamp": "",
+  "instagram": "",
+  "intro": "Meet Heiress. Seattle sludge and post-metal since 2006.",
+  "facts": [
+    {
+      "card": "Founded 2006 by Wes Reed",
+      "say": "Guitarist Wes Reed started Heiress in Seattle in 2006.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Vocals: John Pettibone",
+      "say": "John Pettibone took over vocals in 2008. He sang in Himsa and Undertow before that.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Signed to Deathwish, 2010",
+      "say": "Deathwish signed them in 2010.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Newest: Nowhere Nearer",
+      "say": "Distant Fires came out in 2021 and Nowhere Nearer in 2024.",
+      "src": [
+        0
+      ]
+    }
+  ],
+  "listen": "Distant Fires (2021)",
+  "sources": [
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heiress_(band)"
+    }
+  ]
+}
