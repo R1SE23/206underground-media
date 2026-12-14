@@ -1,0 +1,50 @@
+{
+  "id": "ninety-pound-wuss",
+  "band": "Ninety Pound Wuss",
+  "from": "Port Angeles, WA",
+  "sounds": [
+    "punk",
+    "hardcore",
+    "post-hardcore"
+  ],
+  "bandcamp": "",
+  "instagram": "",
+  "intro": "Meet Ninety Pound Wuss. Nineties punk from Port Angeles, back from the dead.",
+  "facts": [
+    {
+      "card": "Port Angeles, 1994",
+      "say": "They started in Port Angeles in 1994.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Tooth & Nail, 1995",
+      "say": "Tooth and Nail Records signed them in 1995. Three albums followed, up to Short Hand Operation in 1999.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Quit around 2000",
+      "say": "They called it quits around 2000. The singer said nobody wanted to keep playing in the Christian music industry.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Reunited 2023",
+      "say": "They came back in 2023, with shows in Bremerton and at Furnace Fest.",
+      "src": [
+        0
+      ]
+    }
+  ],
+  "listen": "Short Hand Operation (1999)",
+  "sources": [
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ninety_Pound_Wuss"
+    }
+  ]
+}
