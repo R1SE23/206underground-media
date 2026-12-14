@@ -1,0 +1,55 @@
+{
+  "id": "witch-ripper",
+  "band": "Witch Ripper",
+  "from": "Seattle, WA",
+  "sounds": [
+    "sludge metal",
+    "doom",
+    "prog"
+  ],
+  "bandcamp": "https://witchripper.bandcamp.com",
+  "instagram": "",
+  "intro": "Meet Witch Ripper. Seattle sludge metal.",
+  "facts": [
+    {
+      "card": "Four-piece, three singers",
+      "say": "Chad Fox, Brian Kim and Curtis Parker all sing. Joe Eck plays drums.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Split with Brume, 2019",
+      "say": "They did a split with Brume in 2019.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "Multi-album deal: Magnetic Eye",
+      "say": "They signed a multi album deal with Magnetic Eye Records.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "The Flight After the Fall",
+      "say": "Their first record there was The Flight After the Fall.",
+      "src": [
+        0,
+        1
+      ]
+    }
+  ],
+  "listen": "The Flight After the Fall (2023)",
+  "sources": [
+    {
+      "name": "The Obelisk",
+      "url": "https://theobelisk.net/obelisk/?p=117248"
+    },
+    {
+      "name": "The Sleeping Shaman",
+      "url": "https://thesleepingshaman.com/reviews/review-witch-ripper-flight-after-fall/"
+    }
+  ]
+}
