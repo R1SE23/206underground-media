@@ -1,0 +1,48 @@
+{
+  "intro": "this is instant crush, a group out of tacoma, wa.",
+  "sounds": [],
+  "facts": [
+    {
+      "card": "tacoma group, going since 2021",
+      "say": "instant crush started in 2021, right down the road in tacoma.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "album out october 2024",
+      "say": "their album I’M SORRY I DIDN’T BITE MY TONGUE came out october 25, 2024.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "deluxe edition out march 2026",
+      "say": "then the deluxe version, I'M SORRY I DIDN’T BITE MY TONGUE (DELUXE), came out march 13, 2026. that's the newest one.",
+      "src": [
+        2
+      ]
+    }
+  ],
+  "listen": "I'M SORRY I DIDN’T BITE MY TONGUE (DELUXE) (2026)",
+  "id": "instant-crush",
+  "band": "instant crush",
+  "from": "Tacoma, WA",
+  "instagram": "@weareinstantcrush",
+  "researched": true,
+  "art_album": "I'M SORRY I DIDN’T BITE MY TONGUE (DELUXE)",
+  "sources": [
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/ff590bb5-c4a1-40e2-8310-28b5ffb6a919"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/df98472e-4792-4fac-8b4e-410e9a6024e0"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/e02e1d8c-517a-4b45-a053-96965eecf836"
+    }
+  ]
+}
