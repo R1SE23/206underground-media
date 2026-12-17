@@ -1,0 +1,54 @@
+{
+  "intro": "this is palettes, a band from seattle.",
+  "sounds": [
+    "rock"
+  ],
+  "facts": [
+    {
+      "card": "palettes, seattle rock band",
+      "say": "palettes is a rock band out of seattle, wa. local, so you can actually go see them.",
+      "src": [
+        0,
+        1
+      ]
+    },
+    {
+      "card": "new single: sandstone. (silhouettes)",
+      "say": "their newest single is \"sandstone. (silhouettes)\", first out february 4th, 2026.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "one track, filed under rock",
+      "say": "it's a single track on apple music, filed under rock.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "label line: ℗ 2025 palettes",
+      "say": "and the label line just says palettes. their own name on it.",
+      "src": [
+        0
+      ]
+    }
+  ],
+  "listen": "sandstone. (silhouettes) (2026)",
+  "id": "palettes",
+  "band": "palettes",
+  "from": "Seattle, WA",
+  "instagram": "@palettesband",
+  "researched": true,
+  "art_album": "sandstone. (silhouettes)",
+  "sources": [
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/sandstone-silhouettes-single/1865599038"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/palettesband/"
+    }
+  ]
+}
