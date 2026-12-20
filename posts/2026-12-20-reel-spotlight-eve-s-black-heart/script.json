@@ -1,0 +1,28 @@
+{
+  "intro": "Meet Eve's Black Heart, from Seattle.",
+  "sounds": [
+    "punk"
+  ],
+  "facts": [
+    {
+      "card": "NEWEST: Eve's Black Heart (2024)",
+      "say": "Newest album: Eve's Black Heart, from 2024.",
+      "src": [
+        0
+      ]
+    }
+  ],
+  "listen": "Eve's Black Heart (2024)",
+  "id": "eve-s-black-heart",
+  "band": "Eve's Black Heart",
+  "from": "Seattle, WA",
+  "instagram": "@evesblackheart",
+  "researched": true,
+  "art_album": "Eve's Black Heart",
+  "sources": [
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/eves-black-heart/1767351100"
+    }
+  ]
+}
