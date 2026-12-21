@@ -1,0 +1,28 @@
+{
+  "intro": "Meet No Signs Of Serenity, from Seattle.",
+  "sounds": [
+    "metal"
+  ],
+  "facts": [
+    {
+      "card": "NEWEST: Callous Scars (2026)",
+      "say": "Newest single: Callous Scars, from 2026.",
+      "src": [
+        0
+      ]
+    }
+  ],
+  "listen": "Callous Scars (2026)",
+  "id": "no-signs-of-serenity",
+  "band": "No Signs Of Serenity",
+  "from": "Seattle, WA",
+  "instagram": "@nosignsofserenity",
+  "researched": true,
+  "art_album": "Callous Scars",
+  "sources": [
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/callous-scars-single/1881313659"
+    }
+  ]
+}
