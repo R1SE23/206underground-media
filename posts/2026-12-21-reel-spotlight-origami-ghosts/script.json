@@ -1,0 +1,59 @@
+{
+  "intro": "Meet Origami Ghosts, from Seattle.",
+  "sounds": [],
+  "facts": [
+    {
+      "card": "NEWEST: Healthy Travel Potions (2019)",
+      "say": "Newest album: Healthy Travel Potions, from 2019.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "15 tracks",
+      "say": "15 tracks on that one.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "ALSO: Short Momentum (2009)",
+      "say": "Then go back to Short Momentum, from 2009.",
+      "src": [
+        2
+      ]
+    },
+    {
+      "card": "ALSO: Solving My Own Puzzles... (2007)",
+      "say": "Then go back to Solving My Own Puzzles..., from 2007.",
+      "src": [
+        3
+      ]
+    }
+  ],
+  "listen": "Healthy Travel Potions (2019)",
+  "id": "origami-ghosts",
+  "band": "Origami Ghosts",
+  "from": "Seattle, WA",
+  "instagram": "",
+  "researched": true,
+  "art_album": "Healthy Travel Potions",
+  "sources": [
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/c767c4e0-7a23-4922-aec9-b70221de8409"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/healthy-travel-potions/1463340475"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/ca164b38-017f-4ceb-abd7-c48ba5f37273"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/93cf8901-746b-4b6f-8fa8-f69fe56510ed"
+    }
+  ]
+}
