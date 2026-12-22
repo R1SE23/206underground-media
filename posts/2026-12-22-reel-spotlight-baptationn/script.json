@@ -1,0 +1,51 @@
+{
+  "intro": "Meet BaptationN, from Tacoma.",
+  "sounds": [
+    "metal"
+  ],
+  "facts": [
+    {
+      "card": "METAL",
+      "say": "They play metal.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Irony and Sheep, and Maybe a Portal (2024)",
+      "say": "Newest single: Irony and Sheep, and Maybe a Portal, from 2024.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "THURSDAY, DEC 31, REAL ART TACOMA",
+      "say": "Catch them Thursday, Dec 31 at Real Art Tacoma.",
+      "show": true,
+      "src": [
+        2
+      ]
+    }
+  ],
+  "listen": "Irony and Sheep, and Maybe a Portal (2024)",
+  "id": "baptationn",
+  "band": "BaptationN",
+  "from": "Tacoma, WA",
+  "instagram": "@baptationn",
+  "researched": true,
+  "art_album": "Irony and Sheep, and Maybe a Portal",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/baptationn/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/irony-and-sheep-and-maybe-a-portal-single/1763960295"
+    },
+    {
+      "name": "show listing",
+      "url": "https://www.seattleareapunkshows.org/"
+    }
+  ]
+}
