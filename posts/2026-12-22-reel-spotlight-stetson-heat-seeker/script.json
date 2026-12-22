@@ -1,0 +1,51 @@
+{
+  "intro": "Meet Stetson Heat Seeker, from Seattle.",
+  "sounds": [
+    "punk"
+  ],
+  "facts": [
+    {
+      "card": "PUNK",
+      "say": "They play punk.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Sharpshooter (2026)",
+      "say": "Newest single: Sharpshooter, from 2026.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "THURSDAY, DEC 31, THE SUNSET TAVERN",
+      "say": "Catch them Thursday, Dec 31 at The Sunset Tavern.",
+      "show": true,
+      "src": [
+        2
+      ]
+    }
+  ],
+  "listen": "Sharpshooter (2026)",
+  "id": "stetson-heat-seeker",
+  "band": "Stetson Heat Seeker",
+  "from": "Seattle, WA",
+  "instagram": "@stetsonheatseeker",
+  "researched": true,
+  "art_album": "Sharpshooter",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/stetsonheatseeker/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/sharpshooter-single/6778762179"
+    },
+    {
+      "name": "show listing",
+      "url": "https://dice.fm/browse/seattle-5e3c245c136e51081e406ed1/music/gig/screamo"
+    }
+  ]
+}
