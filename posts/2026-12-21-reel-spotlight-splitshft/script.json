@@ -1,0 +1,51 @@
+{
+  "intro": "Meet Splitshft, from Olympia.",
+  "sounds": [
+    "alternative"
+  ],
+  "facts": [
+    {
+      "card": "ALTERNATIVE",
+      "say": "They play alternative.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Inspiration (2025)",
+      "say": "Newest single: Inspiration, from 2025.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "SATURDAY, DEC 26, EL CORAZON",
+      "say": "Catch them Saturday, Dec 26 at El Corazon.",
+      "show": true,
+      "src": [
+        2
+      ]
+    }
+  ],
+  "listen": "Inspiration (2025)",
+  "id": "splitshft",
+  "band": "Splitshft",
+  "from": "Olympia, WA",
+  "instagram": "@splitshft",
+  "researched": true,
+  "art_album": "Inspiration",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/splitshft/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/inspiration-single/1803626871"
+    },
+    {
+      "name": "show listing",
+      "url": "https://www.elcorazonseattle.com/shows/boydream-26-dec"
+    }
+  ]
+}
