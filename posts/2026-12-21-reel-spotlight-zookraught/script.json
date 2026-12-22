@@ -1,0 +1,54 @@
+{
+  "intro": "Meet Zookraught, from Seattle.",
+  "sounds": [],
+  "facts": [
+    {
+      "card": "NEWEST: PRESSURE (2026)",
+      "say": "Newest album: PRESSURE, from 2026.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "ALSO: VIDA VIOLET, GRIP IT SHAKE IT",
+      "say": "Before that, VIDA VIOLET from 2024 and GRIP IT SHAKE IT from 2023.",
+      "src": [
+        1,
+        2
+      ]
+    },
+    {
+      "card": "THURSDAY, DEC 31, ADDABALL",
+      "say": "Catch them Thursday, Dec 31 at AddABall.",
+      "show": true,
+      "src": [
+        3
+      ]
+    }
+  ],
+  "listen": "PRESSURE (2026)",
+  "id": "zookraught",
+  "band": "Zookraught",
+  "from": "Seattle, WA",
+  "instagram": "@zookraught",
+  "researched": true,
+  "art_album": "PRESSURE",
+  "sources": [
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/7ec878a8-5e69-487f-a4c0-a53b1660b27b"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/b1e5f9bc-53b2-4c8e-9042-01037fb7b5b8"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/ac2250bf-675d-4a7d-a5a2-152ca62dbda5"
+    },
+    {
+      "name": "show listing",
+      "url": "https://www.seattleareapunkshows.org/"
+    }
+  ]
+}
