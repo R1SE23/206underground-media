@@ -1,0 +1,50 @@
+{
+  "intro": "Meet Inpathos, from Bellingham.",
+  "sounds": [
+    "metal"
+  ],
+  "facts": [
+    {
+      "card": "METAL",
+      "say": "They play metal.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Apparitions (2025)",
+      "say": "Newest album: Apparitions, from 2025. 12 tracks.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "ALSO: Divinity",
+      "say": "Before that, Divinity from 2020.",
+      "src": [
+        2
+      ]
+    }
+  ],
+  "listen": "Apparitions (2025)",
+  "id": "inpathos",
+  "band": "Inpathos",
+  "from": "Bellingham, WA",
+  "instagram": "@inpathosband",
+  "researched": true,
+  "art_album": "Apparitions",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/inpathosband/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/apparitions/1831881111"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/divinity/1520716282"
+    }
+  ]
+}
