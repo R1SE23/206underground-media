@@ -1,0 +1,51 @@
+{
+  "intro": "Meet Ruston Way, from Tacoma.",
+  "sounds": [
+    "alternative",
+    "pop"
+  ],
+  "facts": [
+    {
+      "card": "ALTERNATIVE AND POP",
+      "say": "They play alternative and pop.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Era (2026)",
+      "say": "Newest album: Era, from 2026. 11 tracks.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "ALSO: Begin",
+      "say": "Before that, Begin from 2024.",
+      "src": [
+        2
+      ]
+    }
+  ],
+  "listen": "Era (2026)",
+  "id": "ruston-way",
+  "band": "Ruston Way",
+  "from": "Tacoma, WA",
+  "instagram": "@rustonwayband",
+  "researched": true,
+  "art_album": "Era",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/rustonwayband/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/era/1886723165"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/begin/1742772805"
+    }
+  ]
+}
