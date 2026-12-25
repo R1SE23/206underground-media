@@ -1,0 +1,50 @@
+{
+  "intro": "Meet MiSSMANAGED, from Seattle.",
+  "sounds": [
+    "rock"
+  ],
+  "facts": [
+    {
+      "card": "ROCK",
+      "say": "They play rock.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Anger Management (2025)",
+      "say": "Newest album: Anger Management, from 2025.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "ALSO: A Very Angry Xmas",
+      "say": "Before that, A Very Angry Xmas from 2024.",
+      "src": [
+        2
+      ]
+    }
+  ],
+  "listen": "Anger Management (2025)",
+  "id": "missmanaged",
+  "band": "MiSSMANAGED",
+  "from": "Seattle, WA",
+  "instagram": "@missmanagedband",
+  "researched": true,
+  "art_album": "Anger Management",
+  "sources": [
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/cdc7f824-83e9-4db8-b858-6674bd604924"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/0680b848-f5bb-4f24-a0ae-c09666ab6988"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/5c02afb8-29ec-4d17-a4e2-481ef0cabb9a"
+    }
+  ]
+}
