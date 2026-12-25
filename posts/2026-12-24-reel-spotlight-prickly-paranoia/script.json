@@ -1,0 +1,40 @@
+{
+  "intro": "Meet Prickly Paranoia, from Tacoma.",
+  "sounds": [
+    "alternative",
+    "rock"
+  ],
+  "facts": [
+    {
+      "card": "ALTERNATIVE AND ROCK",
+      "say": "They play alternative and rock.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Car Crash (2026)",
+      "say": "Newest single: Car Crash, from 2026.",
+      "src": [
+        1
+      ]
+    }
+  ],
+  "listen": "Car Crash (2026)",
+  "id": "prickly-paranoia",
+  "band": "Prickly Paranoia",
+  "from": "Tacoma, WA",
+  "instagram": "@pricklyparanoia",
+  "researched": true,
+  "art_album": "Car Crash",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/pricklyparanoia/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/car-crash-single/6788799906"
+    }
+  ]
+}
