@@ -1,0 +1,60 @@
+{
+  "intro": "Meet waltzerr, from Seattle.",
+  "sounds": [],
+  "facts": [
+    {
+      "card": "ALTERNATIVE",
+      "say": "They play alternative.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Tomorrow Will Be Better (2026)",
+      "say": "Newest album: Tomorrow Will Be Better, from 2026.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "ALSO: Small Talk",
+      "say": "Before that, Small Talk from 2024.",
+      "src": [
+        2
+      ]
+    },
+    {
+      "card": "THURSDAY, JAN 7, BARBOZA",
+      "say": "Catch them Thursday, Jan 7 at Barboza.",
+      "show": true,
+      "src": [
+        3
+      ]
+    }
+  ],
+  "listen": "Tomorrow Will Be Better (2026)",
+  "id": "waltzerr",
+  "band": "waltzerr",
+  "from": "Seattle, WA",
+  "instagram": "",
+  "researched": true,
+  "art_album": "Tomorrow Will Be Better",
+  "sources": [
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/b4b925f5-a6d2-43c0-9065-b12f4f587088"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/df7b1ce8-830f-49d8-829a-03f088972d02"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/dd55f305-6fc9-45bb-b908-b433d7e1e727"
+    },
+    {
+      "name": "show listing",
+      "url": "https://www.seattleareapunkshows.org/"
+    }
+  ]
+}
