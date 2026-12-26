@@ -1,0 +1,64 @@
+{
+  "intro": "Meet Less Than Three, from Bremerton.",
+  "sounds": [
+    "pop",
+    "rock",
+    "pop punk"
+  ],
+  "facts": [
+    {
+      "card": "POP AND ROCK",
+      "say": "They play pop and rock.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: I Won't Say That (2026)",
+      "say": "Newest album: I Won't Say That, from 2026. 11 tracks.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "ALSO: Say No to the Suits",
+      "say": "Before that, Say No to the Suits from 2019.",
+      "src": [
+        2
+      ]
+    },
+    {
+      "card": "THURSDAY, JAN 7, THE CHARLESTON",
+      "say": "Catch them Thursday, Jan 7 at The Charleston.",
+      "show": true,
+      "src": [
+        3
+      ]
+    }
+  ],
+  "listen": "I Won't Say That (2026)",
+  "id": "less-than-three",
+  "band": "Less Than Three",
+  "from": "Bremerton, WA",
+  "instagram": "@lessthanthreeseattle",
+  "researched": true,
+  "art_album": "I Won't Say That",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/lessthanthreeseattle/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/i-wont-say-that/1891130235"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/say-no-to-the-suits-ep/1471822030"
+    },
+    {
+      "name": "show listing",
+      "url": "https://www.seattleareapunkshows.org/"
+    }
+  ]
+}
