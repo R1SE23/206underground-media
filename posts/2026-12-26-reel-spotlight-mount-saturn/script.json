@@ -1,0 +1,50 @@
+{
+  "intro": "Meet Mount Saturn, from Seattle.",
+  "sounds": [
+    "metal"
+  ],
+  "facts": [
+    {
+      "card": "METAL",
+      "say": "They play metal.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: O, Great Moon (2022)",
+      "say": "Newest album: O, Great Moon, from 2022. 6 tracks.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "ALSO: Kiss the Ring",
+      "say": "Before that, Kiss the Ring from 2019.",
+      "src": [
+        2
+      ]
+    }
+  ],
+  "listen": "O, Great Moon (2022)",
+  "id": "mount-saturn",
+  "band": "Mount Saturn",
+  "from": "Seattle, WA",
+  "instagram": "@mountsaturn",
+  "researched": true,
+  "art_album": "O, Great Moon",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/mountsaturn/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/o-great-moon/1615847034"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/kiss-the-ring-ep/1453476630"
+    }
+  ]
+}
