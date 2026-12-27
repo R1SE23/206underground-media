@@ -1,0 +1,49 @@
+{
+  "intro": "Meet Fastener, from Olympia.",
+  "sounds": [],
+  "facts": [
+    {
+      "card": "NEWEST: Card Suit Song (2026)",
+      "say": "Newest album: Card Suit Song, from 2026.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "ALSO: Fastener",
+      "say": "Before that, Fastener from 2023.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "FRIDAY, JAN 8, DUMPSTER VALUES",
+      "say": "Catch them Friday, Jan 8 at Dumpster Values.",
+      "show": true,
+      "src": [
+        2
+      ]
+    }
+  ],
+  "listen": "Card Suit Song (2026)",
+  "id": "fastener",
+  "band": "Fastener",
+  "from": "Olympia, WA",
+  "instagram": "",
+  "researched": true,
+  "art_album": "Card Suit Song",
+  "sources": [
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/7e9aba20-d015-4754-a15f-9735cca730d5"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/cf83753a-3f5d-4fd6-8a43-bdf9effea13c"
+    },
+    {
+      "name": "show listing",
+      "url": "https://www.seattleareapunkshows.org/"
+    }
+  ]
+}
