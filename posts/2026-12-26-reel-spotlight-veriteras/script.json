@@ -1,0 +1,67 @@
+{
+  "intro": "Meet Veriteras, from Seattle.",
+  "sounds": [
+    "metal"
+  ],
+  "facts": [
+    {
+      "card": "METAL",
+      "say": "They play metal.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: The Dark Horizon (2024)",
+      "say": "Newest album: The Dark Horizon, from 2024. 9 tracks.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "ALSO: Shadow of Death, Citadel EP",
+      "say": "Before that, Shadow of Death from 2022 and Citadel EP from 2021.",
+      "src": [
+        2,
+        3
+      ]
+    },
+    {
+      "card": "FRIDAY, JAN 8, THE FUNHOUSE",
+      "say": "Catch them Friday, Jan 8 at The Funhouse.",
+      "show": true,
+      "src": [
+        4
+      ]
+    }
+  ],
+  "listen": "The Dark Horizon (2024)",
+  "id": "veriteras",
+  "band": "Veriteras",
+  "from": "Seattle, WA",
+  "instagram": "@veriteras",
+  "researched": true,
+  "art_album": "The Dark Horizon",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/veriteras/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/the-dark-horizon/1731732014"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/shadow-of-death/1613224317"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/citadel-ep/1613432153"
+    },
+    {
+      "name": "show listing",
+      "url": "https://www.elcorazonseattle.com/shows/veriteras-08-jan"
+    }
+  ]
+}
