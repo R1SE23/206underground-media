@@ -1,0 +1,40 @@
+{
+  "intro": "Meet Bonney Rubble, from Seattle.",
+  "sounds": [
+    "metal",
+    "alternative"
+  ],
+  "facts": [
+    {
+      "card": "METAL AND ALTERNATIVE",
+      "say": "They play metal and alternative.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Bonney Rubble (2025)",
+      "say": "Newest album: Bonney Rubble, from 2025. 6 tracks.",
+      "src": [
+        1
+      ]
+    }
+  ],
+  "listen": "Bonney Rubble (2025)",
+  "id": "bonney-rubble",
+  "band": "Bonney Rubble",
+  "from": "Seattle, WA",
+  "instagram": "@bonneyrubble",
+  "researched": true,
+  "art_album": "Bonney Rubble",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/bonneyrubble/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/bonney-rubble/1846325901"
+    }
+  ]
+}
