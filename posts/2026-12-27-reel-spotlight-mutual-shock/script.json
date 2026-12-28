@@ -1,0 +1,63 @@
+{
+  "intro": "Meet Mutual Shock, from Seattle.",
+  "sounds": [
+    "rock",
+    "pop"
+  ],
+  "facts": [
+    {
+      "card": "ROCK AND POP",
+      "say": "They play rock and pop.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Tools of Western Aggression (2026)",
+      "say": "Newest ep: Tools of Western Aggression, from 2026. 5 tracks.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "ALSO: Stimulus Progression",
+      "say": "Before that, Stimulus Progression from 2024.",
+      "src": [
+        2
+      ]
+    },
+    {
+      "card": "SATURDAY, JAN 9, ADD A BALL",
+      "say": "Catch them Saturday, Jan 9 at Add A Ball.",
+      "show": true,
+      "src": [
+        3
+      ]
+    }
+  ],
+  "listen": "Tools of Western Aggression (2026)",
+  "id": "mutual-shock",
+  "band": "Mutual Shock",
+  "from": "Seattle, WA",
+  "instagram": "@mutualshock",
+  "researched": true,
+  "art_album": "Tools of Western Aggression",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/mutualshock/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/tools-of-western-aggression-ep/1884589688"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/stimulus-progression/1745423429"
+    },
+    {
+      "name": "show listing",
+      "url": "https://www.seattleareapunkshows.org/"
+    }
+  ]
+}
