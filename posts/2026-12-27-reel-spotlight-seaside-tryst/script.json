@@ -1,0 +1,64 @@
+{
+  "intro": "Meet Seaside Tryst, from Seattle.",
+  "sounds": [
+    "rock",
+    "alternative",
+    "dance"
+  ],
+  "facts": [
+    {
+      "card": "ROCK AND ALTERNATIVE",
+      "say": "They play rock and alternative.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Different Places (2023)",
+      "say": "Newest album: Different Places, from 2023. 10 tracks.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "ALSO: Seaside Tryst EP",
+      "say": "Before that, Seaside Tryst EP from 2015.",
+      "src": [
+        2
+      ]
+    },
+    {
+      "card": "SATURDAY, JAN 9, ADD A BALL",
+      "say": "Catch them Saturday, Jan 9 at Add A Ball.",
+      "show": true,
+      "src": [
+        3
+      ]
+    }
+  ],
+  "listen": "Different Places (2023)",
+  "id": "seaside-tryst",
+  "band": "Seaside Tryst",
+  "from": "Seattle, WA",
+  "instagram": "@seasidetryst",
+  "researched": true,
+  "art_album": "Different Places",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/seasidetryst/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/different-places/1702886043"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/seaside-tryst-ep/981836917"
+    },
+    {
+      "name": "show listing",
+      "url": "https://www.seattleareapunkshows.org/"
+    }
+  ]
+}
