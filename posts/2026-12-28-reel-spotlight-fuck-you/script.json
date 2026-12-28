@@ -1,0 +1,63 @@
+{
+  "id": "fuck-you",
+  "band": "Fuck You!",
+  "from": "Seattle, WA",
+  "sounds": [
+    "hardcore",
+    "punk"
+  ],
+  "bandcamp": "https://fuckyou.bandcamp.com",
+  "instagram": "@fuckyouhc",
+  "art_file": "data/art/fuck-you.jpg",
+  "art_credit": "Flyer via @fuckyouhc.",
+  "intro": "This band is called Fuck You! Seattle hardcore punk.",
+  "facts": [
+    {
+      "card": "Anti-fascist NW hardcore",
+      "say": "They call it anti-fascist, anti-capitalist hardcore from the northwest.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "First demo: May 2021",
+      "say": "The first demo came out in May 2021. Five tracks.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "New album: 17 tracks",
+      "say": "The new album came out this February. 17 tracks, recorded at Peel Studios.",
+      "src": [
+        2
+      ]
+    },
+    {
+      "card": "New Year's Day benefit for Lambert House",
+      "say": "And their New Year's Day show is a benefit for Lambert House, Seattle's center for LGBTQ youth.",
+      "src": [
+        3
+      ]
+    }
+  ],
+  "listen": "Does \"Fuck You!\" Sound Serious Enough? (2026)",
+  "sources": [
+    {
+      "name": "@fuckyouhc",
+      "url": "https://www.instagram.com/fuckyouhc/"
+    },
+    {
+      "name": "Bandcamp",
+      "url": "https://fuckyou.bandcamp.com/album/fuck-you-demo"
+    },
+    {
+      "name": "Bandcamp",
+      "url": "https://fuckyou.bandcamp.com/album/does-fuck-you-sound-serious-enough"
+    },
+    {
+      "name": "The Funhouse",
+      "url": "https://www.elcorazonseattle.com/shows/lambert-house-benefit-accidental-stuntman-fetus-joe-fuck-you-head-plague-01-jan"
+    }
+  ]
+}
