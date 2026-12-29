@@ -1,0 +1,39 @@
+{
+  "intro": "Meet Baby Grendel, from the Pacific Northwest.",
+  "sounds": [
+    "alternative"
+  ],
+  "facts": [
+    {
+      "card": "ALTERNATIVE",
+      "say": "They play alternative.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Talk Down (2026)",
+      "say": "Newest single: Talk Down, from 2026.",
+      "src": [
+        1
+      ]
+    }
+  ],
+  "listen": "Talk Down (2026)",
+  "id": "baby-grendel",
+  "band": "Baby Grendel",
+  "from": "the Pacific Northwest",
+  "instagram": "@babygrendel",
+  "researched": true,
+  "art_album": "Talk Down",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/babygrendel/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/talk-down-single/6827403529"
+    }
+  ]
+}
