@@ -1,0 +1,53 @@
+{
+  "intro": "Meet Great Comma Thanks, from Seattle.",
+  "sounds": [
+    "dance",
+    "alternative",
+    "electronica"
+  ],
+  "facts": [
+    {
+      "card": "DANCE AND ALTERNATIVE",
+      "say": "They play dance and alternative.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Coca-Cola Hand Massager (2026)",
+      "say": "Newest single: Coca-Cola Hand Massager, from 2026.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "SUNDAY, JAN 10, THE SUNSET TAVERN",
+      "say": "Catch them Sunday, Jan 10 at The Sunset Tavern.",
+      "show": true,
+      "src": [
+        2
+      ]
+    }
+  ],
+  "listen": "Coca-Cola Hand Massager (2026)",
+  "id": "great-comma-thanks",
+  "band": "Great Comma Thanks",
+  "from": "Seattle, WA",
+  "instagram": "@greatcommathanks",
+  "researched": true,
+  "art_album": "Coca-Cola Hand Massager",
+  "sources": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/greatcommathanks/"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/album/coca-cola-hand-massager-single/6782703550"
+    },
+    {
+      "name": "show listing",
+      "url": "https://dice.fm/browse/seattle-5e3c245c136e51081e406ed1/music/gig/screamo"
+    }
+  ]
+}
