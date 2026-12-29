@@ -1,0 +1,65 @@
+{
+  "intro": "Meet Zack Medlin, from Washington.",
+  "sounds": [],
+  "facts": [
+    {
+      "card": "ALTERNATIVE FOLK",
+      "say": "They play alternative folk.",
+      "src": [
+        0
+      ]
+    },
+    {
+      "card": "NEWEST: Not Enough to Go On (2026)",
+      "say": "Newest album: Not Enough to Go On, from 2026.",
+      "src": [
+        1
+      ]
+    },
+    {
+      "card": "ALSO: voice memos, American Dream",
+      "say": "Before that, voice memos from 2024 and American Dream from 2023.",
+      "src": [
+        2,
+        3
+      ]
+    },
+    {
+      "card": "SUNDAY, JAN 10, THE SUNSET TAVERN",
+      "say": "Catch them Sunday, Jan 10 at The Sunset Tavern.",
+      "show": true,
+      "src": [
+        4
+      ]
+    }
+  ],
+  "listen": "Not Enough to Go On (2026)",
+  "id": "zack-medlin",
+  "band": "Zack Medlin",
+  "from": "Washington",
+  "instagram": "",
+  "researched": true,
+  "art_album": "Not Enough to Go On",
+  "sources": [
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/20b70dac-44ad-4508-943a-4c045192dc61"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/cd8feaf6-7e0d-4a83-8d01-b8308b2059d3"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/ef199ea4-ee19-40e1-8e46-de7ac1444ee0"
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/release-group/11b46068-d3db-464f-8a23-56c1b6723cea"
+    },
+    {
+      "name": "show listing",
+      "url": "https://dice.fm/browse/seattle-5e3c245c136e51081e406ed1/music/gig/screamo"
+    }
+  ]
+}
